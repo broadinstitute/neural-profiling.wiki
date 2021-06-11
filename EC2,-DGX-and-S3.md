@@ -25,11 +25,6 @@ Read the
 For DeepProfiler, we want to optimize the speed of the training and profiling. This means using Tensorflow on GPUs. Even the smallest GPU instance improves the speed of DeeeProfiler (DP) by 40 fold.
 The instances I have tried out so far are the P2 and P3 families. The P2 seems to be the cheapest of the GPU instances.
 
-### Details of launching:
-Security Groups: SSH, Source: my local IP at the Broad
-
-Screenshot of details: 
-<img width="1350" alt="Screen Shot 2021-04-29 at 4 20 37 PM" src="https://user-images.githubusercontent.com/56402523/116613784-19f0aa80-a907-11eb-8417-26c7e042dd8e.png">
 
 ## Important commands for cloud computing:
 
