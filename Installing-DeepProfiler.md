@@ -1,5 +1,7 @@
-If using Docker, ignore the below and just pull the docker image. See other Wiki page.
+If using Docker, ignore the below and just pull the docker image. See other Wiki page. Otherwise, follow the below instructions.
 
+# Step by Step
+0. Read the DeepProfiler Wiki
 1. Do not use conda. Install and use virtual env and pip instead. 
 2. Make sure your pip is up to date.
 3. I am not 100% sure, but python 3.6 seems to be the safer option than 3.8.X since you will be running an old tensorflow (TF)
