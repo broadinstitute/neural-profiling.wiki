@@ -1,6 +1,11 @@
 # WIP PAGE
-
 This page documents how to make a docker image for DeepProfiler to be able to run on all OS and instances.
+
+# CHTC resources
+https://chtc.cs.wisc.edu/helloworld.shtml
+https://htcondor.readthedocs.io/en/latest/users-manual/quick-start-guide.html
+https://www.youtube.com/watch?v=p2X6s_7e51k&list=PLO7gMRGDPNumCuo3pCdRk23GDLNKFVjHn&index=3&ab_channel=CenterforHighThroughputComputing
+
 
 
 Introduction pages:
