@@ -12,6 +12,10 @@ Add to submit file for access to server:
 requirements = (Machine == "coba2000.chtc.wisc.edu")
 ```
 
+Connect to server
+`ssh mbornholdt@submit1.chtc.wisc.edu`
+`uwmadison.vpn.wisc.edu`
+
 
 Introduction pages:
 https://hub.docker.com/r/tensorflow/tensorflow/
