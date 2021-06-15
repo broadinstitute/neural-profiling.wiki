@@ -7,6 +7,11 @@ https://htcondor.readthedocs.io/en/latest/users-manual/quick-start-guide.html
 https://www.youtube.com/watch?v=p2X6s_7e51k&list=PLO7gMRGDPNumCuo3pCdRk23GDLNKFVjHn&index=3&ab_channel=CenterforHighThroughputComputing
 
 
+Add to submit file for access to server:
+```accounting_group = COBA
+requirements = (Machine == "coba2000.chtc.wisc.edu")
+```
+
 
 Introduction pages:
 https://hub.docker.com/r/tensorflow/tensorflow/
