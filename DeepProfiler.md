@@ -63,4 +63,10 @@ P3 runs a NVIDIA Tesla V100
 
 The overall time it took was about a week. Although the runtime was probably closer to 5 days.
 
-### Next higher generation
+## Post Processing
+The DeepProfiler.processing function from pycytominer can be used to aggregate the output if DP: https://github.com/cytomining/pycytominer/blob/master/pycytominer/cyto_utils/DeepProfiler_processing.py
+With this, you can aggregate onto a site, well or plate level (well is standard). This is then level3 data and can be further processed. 
+Example run files for this operation can be found in the pre-trained/post-processing part of this repo. 
+
+
+
