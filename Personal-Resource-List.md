@@ -52,4 +52,4 @@ https://docs.google.com/document/d/1AK2SaqG_Pd9h3erFcufzQSzInLrWeGx6aS20RFDL3AA/
 python3 deepprofiler --root=/home/ubuntu/dp/feature1 --config=config.json --metadata=small_index.csv profile 
 
 ```
-
+`command &> file`
