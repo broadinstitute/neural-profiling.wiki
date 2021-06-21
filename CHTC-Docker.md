@@ -31,3 +31,5 @@ Other helpful sites:
 https://github.com/CellProfiler/distribution/blob/master/docker/Dockerfile
 https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/dockerfiles/dockerfiles/gpu.Dockerfile
 https://github.com/NVIDIA/nvidia-docker
+
+Location of files on the CHTC: `/local_group_storage/broad_data/michael`
