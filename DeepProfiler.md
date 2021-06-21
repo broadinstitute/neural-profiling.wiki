@@ -18,7 +18,7 @@ Most problems you will encounter stem from a wrong config, so make sure you have
 - [ ] Make sure the correct CUDA and cuDNN are installed and the paths are correct
 
 ```
-python3 deepprofiler --root=/home/ubuntu/project_dir/ --config=config.json --metadata=index_60.csv profile > logs/19_1.txt &
+python3 deepprofiler --root=/home/ubuntu/project_dir/ --config=config.json --metadata=index_60.csv --logging=mykeyfile.key profile &> logs/log.txt
 ```
 
 ## CUDA and cuDNN 
