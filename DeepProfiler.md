@@ -69,4 +69,7 @@ With this, you can aggregate onto a site, well or plate level (well is standard)
 Example run files for this operation can be found in the pre-trained/post-processing part of this repo. 
 
 
+# Training
+
+sample-sc
 
