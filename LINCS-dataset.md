@@ -21,6 +21,7 @@ Cell centers to the LINCS data can be found on the DGX. Those however are from t
 
 The extracted locations can be found on S3. `backup_locations` holds the large csv that are directly extracted from the SQLite files (from CellProfiler output) and `locations` holds the csv locations that DeepProfiler needs. 
 `https://imaging-platform.s3.us-east-1.amazonaws.com/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/backend/2016_04_01_a549_48hr_batch1`
+`s3://imaging-platform/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/deep_learning/locations/`
 
 These can be extracted via the https://github.com/cytomining/DeepProfiler/commit/accd19c3765bbc44d9307bd6d10522b469b3aab7 script from Juan
 
