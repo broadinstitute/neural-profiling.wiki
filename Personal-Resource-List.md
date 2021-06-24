@@ -49,7 +49,7 @@ Example of a paper outline:
 https://docs.google.com/document/d/1AK2SaqG_Pd9h3erFcufzQSzInLrWeGx6aS20RFDL3AA/edit
 
 ```
-python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --metadata=small_index.csv profile 
+python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --metadata=sub_index.csv --exp efficientnetB0 profile 
 
 ```
 `command &> file`
