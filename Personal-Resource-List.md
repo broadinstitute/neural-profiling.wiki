@@ -53,3 +53,5 @@ python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --me
 
 ```
 `command &> file`
+
+
