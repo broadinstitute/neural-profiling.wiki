@@ -33,3 +33,6 @@ https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/dockerfile
 https://github.com/NVIDIA/nvidia-docker
 
 Location of files on the CHTC: `/local_group_storage/broad_data/michael`
+
+`python3 deepprofiler --root=/local_group_storage/broad_data/michael/training/ --config=config.json --metadata=learning_index.csv --logging=log.key --exp=t1 train
+`
