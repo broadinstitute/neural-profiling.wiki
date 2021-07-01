@@ -83,3 +83,14 @@ Example run files for this operation can be found in the pre-trained/post-proces
 sample-sc
 `python3 deepprofiler --root=/home/ubuntu/dp/features1 --config=config.json --metadata=test_learning_index_2.csv --logging=mykeyfile.key -exp=efficientnet train
 `
+
+# Troubleshooting
+This will detail the most common error messages and how to fix them. 
+First some general things: 
+1. You need to add cache size to the config! `{ "train": { "sampling": "cache_size": 10 }}`
+2. If images are missing but they are in the index file, then DP will throw an error and stop the calculation! 
+3. Beware of the image sizes and the locations in the index. For my dataset, I had to divide the location values by 2
+4. In general, you must have several wells per plate in your index. If you use only one Well, then it gives you a `split` error. 
+
+
+
