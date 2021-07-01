@@ -91,6 +91,45 @@ First some general things:
 2. If images are missing but they are in the index file, then DP will throw an error and stop the calculation! 
 3. Beware of the image sizes and the locations in the index. For my dataset, I had to divide the location values by 2
 4. In general, you must have several wells per plate in your index. If you use only one Well, then it gives you a `split` error. 
+5. Generally, you can not run two DP commands at the same time, unless you restrict the memory usage for a certain process. 
+6. Some crop generators do not work or only work if you sample the data beforehand. I have been mainly using the 'normal' crop generator: `crop_generator`
+
+## Typical errors: 
+```File "deepprofiler/__main__.py", line 162, in train
+    dset = deepprofiler.dataset.image_dataset.read_dataset(context.obj["config"], mode='train')
+  File "/DeepProfiler/deepprofiler/dataset/image_dataset.py", line 243, in read_dataset
+    dset.prepare_training_locations()
+  File "/DeepProfiler/deepprofiler/dataset/image_dataset.py", line 74, in prepare_training_locations
+    locations = pd.concat(locations)
+  File "/usr/local/lib/python3.6/dist-packages/pandas/core/reshape/concat.py", line 284, in concat
+    sort=sort,
+  File "/usr/local/lib/python3.6/dist-packages/pandas/core/reshape/concat.py", line 331, in __init__
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
+```
+This is an unhelpful error that will occur during training or sampling because, either your location files are empty or (more sneaky) because there is a mismatch between config and index. For example, the config can be: 
+```
+"split_field": "Split",
+            "training_values": ["Train"],
+            "validation_values": ["Test"]
+``` 
+while you Split row in the index has the values 'Testing' and 'Training'.
 
 
-
+If your training run abruptly stops here then it is a problem with your single cells and with the crop generators. 
+```
+2021-06-15 13:38:19,497 - WARNING - From /home/ubuntu/dp/DeepProfiler/deepprofiler/imaging/cropping.py:18: calling crop_and_resize_v1 (from tensorflow.python.ops.image_ops_impl) with box_ind is deprecated and will be removed in a future version.
+Instructions for updating:
+box_ind is deprecated, use box_indices instead
+2021-06-15 13:38:19,739 - INFO - NumExpr defaulting to 4 threads.
+Validation data loaded : 195 records of 195
+Waiting for data (15000, 128, 128, 5) [(15000, 3)]
+2021-06-15 13:39:34,215 - WARNING - From /home/ubuntu/dp/DeepProfiler/deepprofiler/imaging/cropping.py:218: The name tf.summary.merge_all is deprecated. Please use tf.compat.v1.summary.merge_all instead.
+2021-06-15 13:39:34,215 - WARNING - From /home/ubuntu/dp/DeepProfiler/deepprofiler/imaging/cropping.py:219: The name tf.summary.FileWriter is deprecated. Please use tf.compat.v1.summary.FileWriter instead.
+2021-06-15 13:39:35,650 - WARNING - From /home/ubuntu/dp/DeepProfiler/deepprofiler/imaging/cropping.py:223: start_queue_runners (from tensorflow.python.training.queue_runner_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+To construct input pipelines, use the `tf.data` module.
+2021-06-15 13:39:35,651 - WARNING - `tf.train.start_queue_runners()` was called when no queue runners were defined. You can safely remove the call to this deprecated function.
+Killed
+```
+To solve this first run the `sample-sc` command and then train afterward. 
