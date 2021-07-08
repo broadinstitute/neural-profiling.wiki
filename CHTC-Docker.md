@@ -34,5 +34,6 @@ https://github.com/NVIDIA/nvidia-docker
 
 Location of files on the CHTC: `/local_group_storage/broad_data/michael`
 
-`python3 deepprofiler --root=/local_group_storage/broad_data/michael/training/ --config=config_train.json --metadata=learning_index.csv --exp=t1 --sample /local_group_storage/broad_data/training/outputs/single-cells-images/ train
-`
+```
+python3 deepprofiler --root=/local_group_storage/broad_data/michael/training --config=config_train.json --metadata=learning_index.csv --exp=t1 --sample=single-cell-sample train
+```
