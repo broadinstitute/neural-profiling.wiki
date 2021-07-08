@@ -37,3 +37,8 @@ Location of files on the CHTC: `/local_group_storage/broad_data/michael`
 ```
 python3 deepprofiler --root=/local_group_storage/broad_data/michael/training --config=config_train.json --metadata=learning_index.csv --exp=t1 --sample=single-cell-sample train
 ```
+
+`
+tf-docker /local_group_storage/broad_data/michael/DeepProfiler > ls /tmp/.keras/models/
+efficientnet-b0_weights_tf_dim_ordering_tf_kernels_autoaugment_notop.h5
+`
