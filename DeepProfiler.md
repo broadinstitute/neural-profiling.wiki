@@ -81,7 +81,7 @@ Example run files for this operation can be found in the pre-trained/post-proces
 # Training
 
 sample-sc
-`python3 deepprofiler --root=/home/ubuntu/dp/features1 --config=config.json --metadata=test_learning_index_2.csv --logging=mykeyfile.key -exp=efficientnet train
+`python3 deepprofiler --root=/home/ubuntu/dp/features1 --config=config.json --metadata=train_sub_index.csv --logging=log.key --exp=efficientnet_train train &> logs/train_eff2.txt
 `
 
 # Troubleshooting
