@@ -76,7 +76,10 @@ The DeepProfiler.processing function from pycytominer can be used to aggregate t
 With this, you can aggregate onto a site, well or plate level (well is standard). This is then level3 data and can be further processed. 
 Example run files for this operation can be found in the pre-trained/post-processing part of this repo. 
 
+# Single cell samples
+TODO Explain why this is needed.
 
+`s3://imaging-platform/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/deep_learning/single-cell-samples/`
 
 # Training
 
