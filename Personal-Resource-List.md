@@ -55,3 +55,7 @@ python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --me
 `command &> file`
 
 
+## Dealing with a large number of files
+mv will be very slow and give `too many arguments` errors. 
+Workaround: 
+* 
