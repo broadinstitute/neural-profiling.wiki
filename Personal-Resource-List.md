@@ -58,4 +58,16 @@ python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --me
 ## Dealing with a large number of files
 mv will be very slow and give `too many arguments` errors. 
 Workaround: 
-* 
+* tar.gz 
+* find . -name "*png" -print > list.txt
+
+Work with tar: 
+```
+tar cvfz FILENAME.tar.gz DIRECTORY/
+tar -zvxf ../test/test.tar.gz
+tar cvfz ../move1.tar.gz --exclude=sc-metadata.csv *
+```
+`
+find . -name “*.png” -print > list.txt 
+tar cvfz ../sample5.tar.gz --files-from list.txt
+`
