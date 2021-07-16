@@ -81,6 +81,8 @@ TODO Explain why this is needed.
 
 `s3://imaging-platform/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/deep_learning/single-cell-samples/`
 
+Speed on P3: A million samples a day. So best run 8 in parallel. Then you need to move them to one file.
+
 # Training
 
 sample-sc
