@@ -71,3 +71,7 @@ tar cvfz ../move1.tar.gz --exclude=sc-metadata.csv *
 find . -name “*.png” -print > list.txt 
 tar cvfz ../sample5.tar.gz --files-from list.txt
 `
+
+`
+find /home -iname '*.zip' -exec mv '{}' /backup/ \;
+`
