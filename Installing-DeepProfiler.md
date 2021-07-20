@@ -96,3 +96,10 @@ When running the demo data from the Wiki: https://github.com/cytomining/DeepProf
 You need to add cache size to the config! 
 `{ "train": { "sampling": "cache_size": 10 }}`
 
+
+# Confusing things about installing DP
+
+1. Explain what TF is needed for what version! Link to the TF sites
+2. TQDM is still missing
+3. The example config has missing cache size and it has a checkpoint which creates an error! 
+4. 
