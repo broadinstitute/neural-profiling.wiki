@@ -101,5 +101,8 @@ You need to add cache size to the config!
 
 1. Explain what TF is needed for what version! Link to the TF sites
 2. TQDM is still missing
-3. The example config has missing cache size and it has a checkpoint which creates an error! 
-4. 
+3. The example config has missing cache size and it has a checkpoint which creates an error! need to set checkpoint to None 
+
+# Installing DP2
+1. Same problems as above. 
+2. Nothing otherwise.
