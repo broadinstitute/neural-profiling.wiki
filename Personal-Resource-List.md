@@ -81,3 +81,6 @@ find /home -iname '*.zip' -exec mv '{}' /backup/ \;
 
 `echo "$(tail -n +2 file.txt)" > file.txt
 `
+
+`2>&1 | tee SomeFile.txt
+`
