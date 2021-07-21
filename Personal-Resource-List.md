@@ -75,5 +75,9 @@ tar cvfz ../sample5.tar.gz --files-from list.txt
 `
 find /home -iname '*.zip' -exec mv '{}' /backup/ \;
 `
+
 `du -a | cut -d/ -f2 | sort | uniq -c | sort -nr 
+`
+
+`echo "$(tail -n +2 file.txt)" > file.txt
 `
