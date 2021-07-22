@@ -163,3 +163,8 @@ Placeholder_1: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
 2021-07-15 18:38:00.370269: I tensorflow/core/common_runtime/placer.cc:54] Placeholder_1: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
 2021-07-15 18:38:01.079451: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
 ```
+
+
+## Speeds
+
+20 hours run. 1 700 000 cells sampled. => 800k / hour
