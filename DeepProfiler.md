@@ -92,6 +92,32 @@ Speed on P3: A million samples a day. So best run 8 in parallel. Then you need t
 sample-sc
 `python3 deepprofiler --root=/home/ubuntu/dp/features1 --config=config.json --metadata=train_sub_index.csv --logging=log.key --exp=efficientnet_train train &> logs/train_eff2.txt
 `
+## Training speeds
+
+`
+ "model": {
+            "name": "efficientnet",
+            "crop_generator": "sampled_crop_generator",
+            "metrics": ["accuracy", "top_k"],
+            "epochs": 10,
+            "initialization":"ImageNet",
+            "params": {
+                "learning_rate": 0.005,
+                "batch_size": 32,
+                "conv_blocks": 0,
+                "feature_dim": 256,
+                "pooling": "avg"
+            },
+ "validation": {
+            "frequency": 2,
+            "top_k": 5,
+            "batch_size": 32,
+            "frame": "val",
+            "sample_first_crops": true
+        }
+
+`
+
 
 # Troubleshooting
 This will detail the most common error messages and how to fix them. 
