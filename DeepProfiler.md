@@ -63,6 +63,10 @@ P3 runs a NVIDIA Tesla V100
 
 The overall time it took was about a week. Although the runtime was probably closer to 5 days.
 
+### Speed of training
+P3: Epoch takes around 6 hours
+
+
 ## Outputs
 
 The outputs can be found under
