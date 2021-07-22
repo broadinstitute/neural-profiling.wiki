@@ -94,7 +94,7 @@ sample-sc
 `
 ## Training speeds
 
-`
+```
  "model": {
             "name": "efficientnet",
             "crop_generator": "sampled_crop_generator",
@@ -116,7 +116,8 @@ sample-sc
             "sample_first_crops": true
         }
 
-`
+```
+Run for 7 hours. Get 98 000/171 000 steps.
 
 
 # Troubleshooting
