@@ -167,4 +167,5 @@ Placeholder_1: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
 
 ## Speeds
 
-20 hours run. 1 700 000 cells sampled. => 800k / hour
+19:53 hours run. 1 714 988 cells sampled. => 800k / hour
+22:06 hours run. 1 952 557 cells sampled. 
