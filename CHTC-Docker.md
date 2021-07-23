@@ -169,6 +169,7 @@ Placeholder_1: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
 
 19:53 hours run. 1 714 988 cells sampled. => 800k / hour
 22:06 hours run. 1 952 557 cells sampled. 
+1+17:48: 3 591 000 cells sampled
 
 Speed of sampling for CHTC is around 100.000 per hour.
 So for a full set of 8 Mil cells, it will take 80 hours.
