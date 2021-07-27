@@ -171,3 +171,9 @@ Killed
 To solve this first run the `sample-sc` command and then train afterward. 
 
 THis can also happened when you have too little memory allocated! This will happen for all commands, be it train, profile, etc
+
+# Trainings
+
+7/27 First successful run. Two prior runs were with divide by null. 
+Trained on top20_moa. 3 epochs, 64 batch size. 
+
