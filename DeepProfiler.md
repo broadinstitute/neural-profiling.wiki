@@ -63,6 +63,8 @@ P3 runs a NVIDIA Tesla V100
 
 The overall time it took was about a week. Although the runtime was probably closer to 5 days.
 
+Profiling on CHTC 0.2 seconds per site. 10 times faster than the others. I also increased batch size here.
+
 ### Speed of training
 P3: Epoch takes around 6 hours
 
