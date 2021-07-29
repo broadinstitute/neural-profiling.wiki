@@ -36,10 +36,13 @@ Location of files on the CHTC: `/local_group_storage/broad_data/michael`
 
 ## AWS
 
+```
+mkdir -p /tmp/.keras/models/
+cp /local_group_storage/broad_data/michael/DeepProfiler/efficientnet-b0_weights_tf_dim_ordering_tf_kernels_autoaugment_notop.h5 /tmp/.keras/models/
+cd /local_group_storage/broad_data/michael/DeepProfiler
+python3 deepprofiler --root=/local_group_storage/broad_data/michael/training --config=config_train.json --metadata=sub_index.csv --exp=728_train --sample=top20 train 2>&1 | tee log_728_train.txt
+```
 
-```
-python3 deepprofiler --root=/local_group_storage/broad_data/michael/training --config=config_train.json --metadata=learning_index.csv --exp=t1 --sample=single-cell-sample train
-```
 
 `
 tf-docker /local_group_storage/broad_data/michael/DeepProfiler > ls /tmp/.keras/models/
