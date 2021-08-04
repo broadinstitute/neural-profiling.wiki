@@ -174,6 +174,47 @@ To solve this first run the `sample-sc` command and then train afterward.
 
 THis can also happened when you have too little memory allocated! This will happen for all commands, be it train, profile, etc
 
+```
+/usr/local/lib/python3.6/dist-packages/tensorflow/python/keras/optimizer_v2/optimizer_v2.py:375: UserWarning: The `lr` argument is deprecated, use `l$
+  "The `lr` argument is deprecated, use `learning_rate` instead.")
+/usr/local/lib/python3.6/dist-packages/tensorflow/python/keras/utils/generic_utils.py:497: CustomMaskWarning: Custom mask layers require a config and$
+  category=CustomMaskWarning)
+Traceback (most recent call last):
+  File "/usr/lib/python3.6/runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "/usr/lib/python3.6/runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "deepprofiler/__main__.py", line 197, in <module>
+    cli(obj={})
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1137, in __call__
+    return self.main(*args, **kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1062, in main
+    rv = self.invoke(ctx)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1668, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1404, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 763, in invoke
+    return __callback(*args, **kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/click/decorators.py", line 26, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "deepprofiler/__main__.py", line 163, in train
+    deepprofiler.learning.training.learn_model(context.obj["config"], dset, epoch, seed)
+  File "/DeepProfiler/deepprofiler/learning/training.py", line 45, in learn_model
+    model.train(epoch, metrics, verbose=verbose)
+  File "/DeepProfiler/deepprofiler/learning/model.py", line 67, in train
+    self.load_weights(epoch)
+  File "/DeepProfiler/deepprofiler/learning/model.py", line 106, in load_weights
+    self.copy_pretrained_weights()
+  File "/DeepProfiler/plugins/models/efficientnet.py", line 106, in copy_pretrained_weights
+    self.feature_model.layers[i + lshift].set_weights(base_model.layers[i].get_weights())
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/keras/engine/base_layer_v1.py", line 1298, in set_weights
+    'shape %s' % (ref_shape, weight.shape))
+ValueError: Layer weight shape (3, 3, 5, 32) not compatible with provided weight shape (3, 3, 3, 32)
+Setting pre-trained weights: 1.69%^Mfinished training 14255088
+
+```
+
 # Trainings
 
 7/27 First successful run. Two prior runs were with divide by null. 
