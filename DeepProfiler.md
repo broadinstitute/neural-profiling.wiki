@@ -217,6 +217,11 @@ Setting pre-trained weights: 1.69%^Mfinished training 14255088
 
 ```
 
+```
+/DeepProfiler/deepprofiler/imaging/cropping.py:49: RuntimeWarning: invalid value encountered in true_divide
+  output[:, :, i] = (output[:, :, i] - mean) / std
+```
+
 # Trainings
 
 7/27 First successful run. Two prior runs were with divide by null. 
