@@ -180,3 +180,9 @@ Placeholder_1: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
 
 Speed of sampling for CHTC is around 100.000 per hour.
 So for a full set of 8 Mil cells, it will take 80 hours.
+
+# Limits of GPU use.
+While using 811_index with 1100 sites of testing, I was able to run validation batch size 40 / learning batch size 64 
+
+Using learning batch 80 was too big and 64 for validation as well. 
+
