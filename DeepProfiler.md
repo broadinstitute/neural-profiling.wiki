@@ -217,6 +217,93 @@ Setting pre-trained weights: 1.69%^Mfinished training 14255088
 
 ```
 
+Other one related to Memory:
+```
+Loading validation data: 1 records of 1114^MLoading validation data: 2 records of 1114^MLoading validation data: 3 records of 1114^MLoading validatio$
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 1375, in _do_call
+    return fn(*args)
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 1360, in _run_fn
+    target_list, run_metadata)
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 1453, in _call_tf_sessionrun
+    run_metadata)
+tensorflow.python.framework.errors_impl.OutOfRangeError: 2 root error(s) found.
+  (0) Out of range: box_index has values outside [0, batch_size)
+         [[{{node train_inputs/cropping/CropAndResize}}]]
+         [[train_inputs/tuple/control_dependency_1/_15]]
+  (1) Out of range: box_index has values outside [0, batch_size)
+         [[{{node train_inputs/cropping/CropAndResize}}]]
+0 successful operations.
+0 derived errors ignored.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.6/runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "/usr/lib/python3.6/runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "deepprofiler/__main__.py", line 197, in <module>
+    cli(obj={})
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1137, in __call__
+    return self.main(*args, **kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1062, in main
+    rv = self.invoke(ctx)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1668, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1404, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 763, in invoke
+    return __callback(*args, **kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/click/decorators.py", line 26, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "deepprofiler/__main__.py", line 163, in train
+    deepprofiler.learning.training.learn_model(context.obj["config"], dset, epoch, seed)
+  File "/DeepProfiler/deepprofiler/learning/training.py", line 45, in learn_model
+    model.train(epoch, metrics, verbose=verbose)
+  File "/DeepProfiler/deepprofiler/learning/model.py", line 58, in train
+    x_validation, y_validation = load_validation_data(self, main_session)
+  File "/DeepProfiler/deepprofiler/learning/model.py", line 143, in load_validation_data
+    session)
+  File "/DeepProfiler/deepprofiler/learning/validation.py", line 35, in load_validation_data
+    dset.scan(validation.process_batches, frame="val")
+  File "/DeepProfiler/deepprofiler/dataset/image_dataset.py", line 182, in scan
+    f(index, image, meta)
+  File "/DeepProfiler/deepprofiler/learning/validation.py", line 21, in process_batches
+    self.config["train"]["validation"]["sample_first_crops"]
+  File "/DeepProfiler/deepprofiler/imaging/cropping.py", line 317, in prepare_image
+    output = session.run(self.input_variables["labeled_crops"], feed_dict)
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 968, in run
+    run_metadata_ptr)
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 1191, in _run
+    feed_dict_tensor, options, run_metadata)
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 1369, in _do_run
+    run_metadata)
+  File "/usr/local/lib/python3.6/dist-packages/tensorflow/python/client/session.py", line 1394, in _do_call
+    raise type(e)(node_def, op, message)
+tensorflow.python.framework.errors_impl.OutOfRangeError: 2 root error(s) found.
+  (0) Out of range: box_index has values outside [0, batch_size)
+         [[node train_inputs/cropping/CropAndResize (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:19) ]]
+         [[train_inputs/tuple/control_dependency_1/_15]]
+  (1) Out of range: box_index has values outside [0, batch_size)
+         [[node train_inputs/cropping/CropAndResize (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:19) ]]
+0 successful operations.
+0 derived errors ignored.
+
+Errors may have originated from an input operation.
+Input Source operations connected to node train_inputs/cropping/CropAndResize:
+ train_inputs/cell_boxes (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:86)
+ train_inputs/box_indicators (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:87)
+ train_inputs/raw_images (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:85)
+ train_inputs/cropping/crop_size (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:18)
+
+Input Source operations connected to node train_inputs/cropping/CropAndResize:
+ train_inputs/cell_boxes (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:86)
+ train_inputs/box_indicators (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:87)
+ train_inputs/raw_images (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:85)
+ train_inputs/cropping/crop_size (defined at /DeepProfiler/deepprofiler/imaging/cropping.py:18)
+
+```
+
 ```
 /DeepProfiler/deepprofiler/imaging/cropping.py:49: RuntimeWarning: invalid value encountered in true_divide
   output[:, :, i] = (output[:, :, i] - mean) / std
