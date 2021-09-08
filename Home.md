@@ -4,10 +4,7 @@ For any questions, don't hesitate to contact [@michaelbornholdt](https://github.
 
 # Project Context
 This project was completed during a research internship during the summer of 2021. My supervisors at the Broad institute are [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and [Shantanu Singh](https://people.broadinstitute.org/people/view/123470129) and my supervisor from Germany is [Prof. Daniel Rückert](https://www.professoren.tum.de/en/rueckert-daniel). 
-The following people were also involved in my project and helped me at various points: 
-- [Gregory Way](https://github.com/gwaygenomics) 
-- [Nikita Moshkov](https://github.com/Arkkienkeli)
-- [Niranj Chandrasekaran](https://github.com/niranjchandrasekaran)
+The following people were also involved in my project and helped me at various points. Thank you to [Gregory Way](https://github.com/gwaygenomics), [Nikita Moshkov](https://github.com/Arkkienkeli) and [Niranj Chandrasekaran](https://github.com/niranjchandrasekaran)
 
 ## Project one-liner
 
@@ -17,11 +14,12 @@ The following people were also involved in my project and helped me at various p
 [The JUMP-Cell Painting Consortium](https://jump-cellpainting.broadinstitute.org) _is creating a new data-driven approach to drug discovery based on cellular imaging, image analysis, and high dimensional data analytics_. This project contributes to the consortium's goal by developing and exploring the pipeline of deep neural-net-driven feature space extraction. 
 
 ## LINCS database 
+The Library of Integrated Network-Based Cellular Signatures, short the [LINCS database](https://github.com/broadinstitute/lincs-cell-painting) aims to create publicly available resources to characterize how cells respond to perturbation. Around 10 million A549 (lung cancer) cells are perturbed with 1,571 different compounds across 6 doses in 5 technical replicates. The classical profiling steps employed in the LINCS project shares many similarities with my project.
 
 # Project and Wiki structure
 
 ## 01 Baseline
-The aim of this [first chapter](https://github.com/broadinstitute/neural-profiling/wiki/Baseline) is to decide on useful evaluation metrics and thus create a baseline of how well the class pipeline performs. Classical feature extraction is done by employing [CellProfiler](https://github.com/CellProfiler/CellProfiler) and following the postprocessing steps found in the [LINCS](https://github.com/broadinstitute/lincs-cell-painting) repository.
+The aim of this [first chapter](https://github.com/broadinstitute/neural-profiling/wiki/Baseline) is to decide on useful evaluation metrics and thus create a baseline of how well the class pipeline performs. Classical feature extraction is done by employing [CellProfiler](https://github.com/CellProfiler/CellProfiler) and following the postprocessing steps found in the LINCS repository.
 
 ## 02 Pre-trained
 In the second chapter, I use [DeepProfiler](https://github.com/cytomining/DeepProfiler), the cell images, and the masked cell locations to infer the features of each cell by running the images through a pre-trained net on DeepProfiler. After using similar postprocessing as for the CellProfiler (CP), I can compare the CP baseline to the pre-trained nets via the evaluation metrics.
