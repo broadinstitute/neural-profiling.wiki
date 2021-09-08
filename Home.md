@@ -5,9 +5,9 @@ For any questions, don't hesitate to contact [@michaelbornholdt](https://github.
 # Project Context
 This project was completed during a research internship during the summer of 2021. My supervisors at the Broad institute are [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and [Shantanu Singh](https://people.broadinstitute.org/people/view/123470129) and my supervisor from Germany is [Prof. Daniel Rückert](https://www.professoren.tum.de/en/rueckert-daniel). 
 The following people were also involved in my project and helped me at various points: 
-- [Gregory Way] (https://github.com/gwaygenomics) 
-- [Nikita Moshkov] (https://github.com/Arkkienkeli)
-- [Niranj Chandrasekaran] (https://github.com/niranjchandrasekaran)
+- [Gregory Way](https://github.com/gwaygenomics) 
+- [Nikita Moshkov](https://github.com/Arkkienkeli)
+- [Niranj Chandrasekaran](https://github.com/niranjchandrasekaran)
 
 ## Project one-liner
 
