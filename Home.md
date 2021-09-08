@@ -1,20 +1,36 @@
-Welcome to the neural-profiling wiki!  
-Owner: Michael Bornholdt
-
+# Neural Profiling
+Welcome to the neural-profiling wiki! This wiki will give you an introduction to the repository and the project as a whole.
+For any questions, don't hesitate to contact [@michaelbornholdt](https://github.com/michaelbornholdt) ([email](mbornhol@broadinstitute.org)). 
 
 # Project Context
-This project was completed during a research internship during the summer of 2021. My supervisors at the Broad institute are [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and [Shantanu Singh](https://people.broadinstitute.org/people/view/123470129) and my supervisor from Germany is [Prof. Daniel Rückert](https://www.professoren.tum.de/en/rueckert-daniel). The following people were also involved in my project and helped me out: 
-- Gregory Way 
-- Nikita Moshkov
-- Niranj Chandrasekaran
+This project was completed during a research internship during the summer of 2021. My supervisors at the Broad institute are [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and [Shantanu Singh](https://people.broadinstitute.org/people/view/123470129) and my supervisor from Germany is [Prof. Daniel Rückert](https://www.professoren.tum.de/en/rueckert-daniel). 
+The following people were also involved in my project and helped me at various points: 
+- [Gregory Way] (https://github.com/gwaygenomics) 
+- [Nikita Moshkov] (https://github.com/Arkkienkeli)
+- [Niranj Chandrasekaran] (https://github.com/niranjchandrasekaran)
 
-# Project Description
-Project in one line:
+## Project one-liner
 
 “I will design a protocol for robustly and scalably quantifying cellular states from images using deep neural networks; the JUMP consortium will use this protocol to profile  >2B cells to generate a dataset that will be made public in 2022”
 
+## JUMP-Cell Painting Consortium
+[The JUMP-Cell Painting Consortium](https://jump-cellpainting.broadinstitute.org) _is creating a new data-driven approach to drug discovery based on cellular imaging, image analysis, and high dimensional data analytics_. This project contributes to the consortium's goal by developing and exploring the pipeline of deep neural-net-driven feature space extraction. 
 
-# Wiki Pages
+## LINCS database 
+
+# Project and Wiki structure
+
+## 01 Baseline
+The aim of this [first chapter](https://github.com/broadinstitute/neural-profiling/wiki/Baseline) is to decide on useful evaluation metrics and thus create a baseline of how well the class pipeline performs. Classical feature extraction is done by employing [CellProfiler](https://github.com/CellProfiler/CellProfiler) and following the postprocessing steps found in the [LINCS](https://github.com/broadinstitute/lincs-cell-painting) repository.
+
+## 02 Pre-trained
+In the second chapter, I use [DeepProfiler](https://github.com/cytomining/DeepProfiler), the cell images, and the masked cell locations to infer the features of each cell by running the images through a pre-trained net on DeepProfiler. After using similar postprocessing as for the CellProfiler (CP), I can compare the CP baseline to the pre-trained nets via the evaluation metrics.
+
+## 03 Trained
+Finally, I train my own models to be able to classify single-cell images into their respective perturbations. This so-called Weakly Supervised Representation Learning leads the pre-trained model to become more sensitive to cell inputs and partially displays better metric scores.
+
+# Additional Wiki pages
+
 ## Project-specific
 - [[EC2, DGX and S3]]
 - [[DeepProfiler]]
