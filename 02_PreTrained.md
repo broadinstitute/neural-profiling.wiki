@@ -25,7 +25,11 @@ r**XX**c**YY**f**ZZ**p01-ch**C**sk1fk1fl1.png, where:
 
 Below is an example image of the RNA channel showing the Nucleoli and cytoplasmic RNA.
 
-![here](https://github.com/broadinstitute/neural-profiling/blob/main/pre-trained/data-prep/01_location_extraction/r01c01f01p01-ch3sk1fk1fl1.png?raw=true)
+![](https://github.com/broadinstitute/neural-profiling/blob/main/pre-trained/data-prep/01_location_extraction/r01c01f01p01-ch3sk1fk1fl1.png =250x250)
+
+![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)
+
+
 
 The location files have an easier nomenclature with RowColumn-Site-Nuclei.csv as in `A01-1-Nuclei.csv` for example. Such a location file will simply hold two columns (X value and Y value) with a list of the positions of all cells in that particular site. These files can be conveniently read by pandas `pd.read_csv("location_file")`. Here are the first rows of such a file.
 ```
