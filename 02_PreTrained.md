@@ -25,9 +25,10 @@ r**XX**c**YY**f**ZZ**p01-ch**C**sk1fk1fl1.png, where:
 
 Below is an example image of the RNA channel showing the Nucleoli and cytoplasmic RNA.
 
-![](https://github.com/broadinstitute/neural-profiling/blob/main/pre-trained/data-prep/01_location_extraction/r01c01f01p01-ch3sk1fk1fl1.png =250x250)
+![](https://github.com/broadinstitute/neural-profiling/blob/main/pre-trained/data-prep/01_location_extraction/r01c01f01p01-ch3sk1fk1fl1.png?v=4&s=10)
 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)
+![](https://avatars3.githubusercontent.com/u/31112269?v=4&s=200)
+
 
 
 
