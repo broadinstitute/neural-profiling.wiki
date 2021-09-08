@@ -18,14 +18,14 @@ The Library of Integrated Network-Based Cellular Signatures, short the [LINCS da
 
 # Project and Wiki structure
 
-## 01 Baseline
-The aim of this [first chapter](https://github.com/broadinstitute/neural-profiling/wiki/01-Baseline) is to decide on useful evaluation metrics and thus create a baseline of how well the class pipeline performs. Classical feature extraction is done by employing [CellProfiler](https://github.com/CellProfiler/CellProfiler) and following the postprocessing steps found in the LINCS repository.
+## 01_Baseline
+The aim of this [first chapter](https://github.com/broadinstitute/neural-profiling/wiki/01_Baseline) is to decide on useful evaluation metrics and thus create a baseline of how well the class pipeline performs. Classical feature extraction is done by employing [CellProfiler](https://github.com/CellProfiler/CellProfiler) and following the postprocessing steps found in the LINCS repository.
 
-## 02 Pre-trained
-In the [second chapter](https://github.com/broadinstitute/neural-profiling/wiki/02-Pre-Trained), I use [DeepProfiler](https://github.com/cytomining/DeepProfiler), the cell images, and the masked cell locations to infer the features of each cell by running the images through a pre-trained net on DeepProfiler. After using similar postprocessing as for the CellProfiler (CP), I can compare the CP baseline to the pre-trained nets via the evaluation metrics.
+## 02_Pre-trained
+In the [second chapter](https://github.com/broadinstitute/neural-profiling/wiki/02_PreTrained), I use [DeepProfiler](https://github.com/cytomining/DeepProfiler), the cell images, and the masked cell locations to infer the features of each cell by running the images through a pre-trained net on DeepProfiler. After using similar postprocessing as for the CellProfiler (CP), I can compare the CP baseline to the pre-trained nets via the evaluation metrics.
 
-## 03 Trained
-[Finally](https://github.com/broadinstitute/neural-profiling/wiki/03-Trained), I train my own models to be able to classify single-cell images into their respective perturbations. This so-called Weakly Supervised Representation Learning leads the pre-trained model to become more sensitive to cell inputs and partially displays better metric scores.
+## 03_Trained
+[Finally](https://github.com/broadinstitute/neural-profiling/wiki/03_Trained), I train my own models to be able to classify single-cell images into their respective perturbations. This so-called Weakly Supervised Representation Learning leads the pre-trained model to become more sensitive to cell inputs and partially displays better metric scores.
 
 # Additional Wiki pages
 
