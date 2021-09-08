@@ -22,6 +22,11 @@ Size:
 
 With each well containing ~2,000 cells and with ~52,000 wells in total, the LINCS database holds around 10 million cells.
 
-The different stages of processing, from images of each site to the aggregated profile (feature space) of a compound, are described in the [`profiles`](https://github.com/broadinstitute/lincs-cell-painting/tree/master/profiles) section of the LINCS repository. While the input data (images and location files) are described in the following chapter, the Pycytominer chapter will go into more detail on the pipeline and decisions made on the post-processing of the pipeline. 
+The different stages of processing, from images of each site to the aggregated profile (feature space) of a compound, are described in the [`profiles`](https://github.com/broadinstitute/lincs-cell-painting/tree/master/profiles) section of the LINCS repository. 
+
+The following chapter will go into more detail on the pipeline and decisions made on the post-processing of profiles. 
+
+
+
 
 
