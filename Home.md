@@ -1,6 +1,6 @@
 # Neural Profiling
 Welcome to the neural-profiling wiki! This wiki will give you an introduction to the repository and the project as a whole.
-For any questions, don't hesitate to contact [@michaelbornholdt](https://github.com/michaelbornholdt) ([email](mbornhol@broadinstitute.org)). 
+For any questions, don't hesitate to contact [@michaelbornholdt](https://github.com/michaelbornholdt) (<mbornhol@broadinstitute.org>). 
 
 # Project Context
 This project was completed during a research internship in the [Carpenter-Singh lab](https://carpenter-singh-lab.broadinstitute.org/people) during the summer of 2021. My supervisors at the Broad institute are [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and [Shantanu Singh](https://people.broadinstitute.org/people/view/123470129) and my supervisor from Germany is [Prof. Daniel Rückert](https://www.professoren.tum.de/en/rueckert-daniel). 
