@@ -2,8 +2,10 @@ In the second chapter, I use [DeepProfiler](https://github.com/cytomining/DeepPr
 
 # Content
 - Images & location files
+- DeepProfiler 
+- Results
 
-
+*** 
 
 # Images & location files
 The CellPainting assay outputs 5 channels for each site. This can be thought of as the equivalent of RGB images which are 3 channels taken of the same subject. One of the many capabilities of the CellPainting software is to segment and mask cells such that the locations of each cell are saved in so-called location files. 
@@ -37,4 +39,14 @@ Nuclei_Location_Center_X,Nuclei_Location_Center_Y
 1247.293622142,54.040914560770204
 ```
 
+*** 
 
+# DeepProfiler
+[DeepProfiler](https://github.com/cytomining/DeepProfiler) (DP) is a set of tools written by [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and his colleagues that allows me to use deep learning to train models as well as infer profiles from the cell images. 
+
+Since DeepProfiler is a work-in-progress code base that has recently been updated to Tensorflow 2.5, there are some tricks to be aware of when using DP or trying to reproduce my work. On [this separate page](https://github.com/broadinstitute/neural-profiling/wiki/DeepProfiler), I have accumulated a long list of practical tips for working with DeepProfiler. 
+
+The models I have used for creating a baseline for neural net profiles are the EfficientNetB0 and the ResNet50V2 since these two nets were already available in DP. I used [DeepProfiler_processing](https://github.com/cytomining/pycytominer/blob/master/pycytominer/cyto_utils/DeepProfiler_processing.py) an additional function of pycytominer that was started by [Greg](https://github.com/gwaygenomics) and finished by myself to aggregate the resulting single cell output of Deepprofiler. After aggregating this data to a well level, the same Pycytominer functions can be used to proceed to the evaluation techniques. !!!! As can be seen in these notebooks, feature selection does not increase or decrease metrics. 
+
+
+The folders ['/pre-trained/efficientnet'](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/efficient_net) ['/pre-trained/resnet'](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/ResNet50v2) contain the resulting profiles 
