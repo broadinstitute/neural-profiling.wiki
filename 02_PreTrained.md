@@ -11,7 +11,7 @@ In the second chapter, I use [DeepProfiler](https://github.com/cytomining/DeepPr
 The CellPainting assay outputs 5 channels for each site. This can be thought of as the equivalent of RGB images which are 3 channels taken of the same subject. One of the many capabilities of the CellPainting software is to segment and mask cells such that the locations of each cell are saved in so-called location files. 
 
 Both images and location files can be downloaded from the S3 `jump-cellpainting` bucket. 
-All images are compressed to PNG format and acessible under [this link](s3://jump-cellpainting/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/2016_04_01_a549_48hr_batch1_compressed/images/) while the locatino csv files can be found [here](s3://jump-cellpainting/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/locations/). Note that these location files can be extracted again from the original SQlite files, if needed.
+All images are compressed to PNG format and acessible under `/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/2016_04_01_a549_48hr_batch1_compressed/images/` while the locatino csv files can be found under `s3://jump-cellpainting/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/locations/`. Note that these location files can be extracted again from the original SQlite files, if needed.
 
 You will need to download these files into the correct spaces of your DeepProfiler project (`project/inputs/images` and `project/inputs/locations`). Refer to the DeepProfiler [wiki](https://github.com/cytomining/DeepProfiler/wiki/2.-Project-structure) and demo for details.
 
@@ -40,7 +40,7 @@ Nuclei_Location_Center_X,Nuclei_Location_Center_Y
 ```
 
 *** 
-
+![](https://github.com/cytomining/DeepProfiler/blob/master/figures/logo/banner.png)
 # DeepProfiler
 [DeepProfiler](https://github.com/cytomining/DeepProfiler) (DP) is a set of tools written by [Juan Caicedo](https://people.broadinstitute.org/people/view/123474817) and his colleagues that allows me to use deep learning to train models as well as infer profiles from the cell images. 
 
@@ -49,4 +49,11 @@ Since DeepProfiler is a work-in-progress code base that has recently been update
 The models I have used for creating a baseline for neural net profiles are the EfficientNetB0 and the ResNet50V2 since these two nets were already available in DP. I used [DeepProfiler_processing](https://github.com/cytomining/pycytominer/blob/master/pycytominer/cyto_utils/DeepProfiler_processing.py) an additional function of pycytominer that was started by [Greg](https://github.com/gwaygenomics) and finished by myself to aggregate the resulting single cell output of Deepprofiler. After aggregating this data to a well level, the same Pycytominer functions can be used to proceed to the evaluation techniques. !!!! As can be seen in these notebooks, feature selection does not increase or decrease metrics. 
 
 
-The folders ['/pre-trained/efficientnet'](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/efficient_net) ['/pre-trained/resnet'](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/ResNet50v2) contain the resulting profiles 
+The folders [`/pre-trained/efficientnet`](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/efficient_net) [`/pre-trained/resnet`](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/ResNet50v2) contain the resulting profiles 
+
+### Results
+
+Again, I can show how Spherizing is the best way to eleviate batch effects and improve the metric scores. Furthermore, there is no significant difference to be found between Efficientnet and Resnet. The Enrichment scores for the pretrained nets outperform the classic baseline by a factor of about 1.3. 
+
+
+
