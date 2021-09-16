@@ -13,10 +13,15 @@ First, check out the [installation guide](https://github.com/cytomining/DeepProf
 - Do not use conda, use virtual env and pip instead
 - Make sure your pip is up to date
 - When running on the old (pre 2.X Tensorflow) version, Python 3.6 is required and 3.7 / 3.8 will likely give errors
-- For old DP version, these are the versions you should have installed efficientnet == 1.1.0; keras == 2.2.5; tensorflow-gpu == 1.15.2 and h5py == 2.10.0
+- For old DP version, these are the versions you should have installed `efficientnet == 1.1.0`; `keras == 2.2.5`; `tensorflow-gpu == 1.15.2` and `h5py == 2.10.0`
 - Manually add `pip install tqdm` (or, better, add it to the requirement.txt) 
 - Change your `config.json` to `{ "train": { "sampling": "cache_size": 10 }}`
 - Run the demo to see if you have succeeded
+
+### Other comments
+When running the demo data from the [Wiki](https://github.com/cytomining/DeepProfiler/wiki/2.-Project-structure)
+You need to add cache size to the config: `{ "train": { "sampling": "cache_size": 10 }}`
+You will also need to set `checkpoint: None` in the demo data to run successfully.  
 
 
 ## Development
