@@ -15,17 +15,30 @@ Inference times are compared by their inference speed of a site in seconds. Prof
 
 Changing the batch size in the config file will slightly affect the time estimates below.
 
-**CPU**
+**CPU**:
 With 4 cores, the profiling runs at ~100 seconds per site. This would result in a very, very long inference time
 
-**P2 GPU**
+**P2 GPU**:
 The cheapest GPU on AWS has an Nvidia Tesla K80 which infers a site in ~10s. Still very slow. 
 
-**P3 GPU** 
+**P3 GPU**:
 The next EC2 generation (NVIDIA Tesla V100) can infer a site in ~2.5 seconds. This allows inferring the LINCS subsection within a handful of days. 
 
-**CHTC**
+**CHTC**:
 On the CTHC server (NVIDA Ampere 100) the speed goes down to ~0.2 seconds per site. The overall time drops to 5 hours.
 
 
 ### Training
+Epoch speeds obviously depend on the size of the dataset (the number of crops) and on the batch size. Training with augmentations increases the training time by a factor of ~1.4. 
+
+The time estimates below were taken from training experiments where I had around 1.5 million cells in the sample folder. 
+
+**P3 GPU**:
+On the T 100 servers, an epoch takes ~ 6 hours. 
+
+**CHTC**:
+On the CTHC server (NVIDA Ampere 100) an epoch training takes around 2 hours. This means that a common training cycle with 20 Epochs can be done in two days. Below is an example of the training output.
+
+```
+13230/13230 [==============================] - 7301s 551ms/step - batch: 6614.5000 - size: 256.0000 - loss: 5.1071 - acc: 0.0776 - top_5: 0.2157 - val_loss: 6.4854 - val_acc: 0.0455 - val_top_5: 0.1378 - lr: 0.0010
+```
