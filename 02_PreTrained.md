@@ -55,7 +55,9 @@ The models I have used for creating a baseline for neural net profiles are the E
 
 The folders [`/pre-trained/efficientnet`](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/efficient_net) [`/pre-trained/resnet`](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/ResNet50v2) contain the resulting profiles 
 
-### Method
+## Methods
+
+**File sizes**
 Given the images and location files and a functional docker image. 
 
 Be aware that a few Terrabytes will be needed to host these experiments. Approximate sizes are shown below. 
@@ -66,7 +68,14 @@ Be aware that a few Terrabytes will be needed to host these experiments. Approxi
 
 Naturally, sizes will differ, depending on the number of crops in the sample for example. 
 
-### Results
+**Input file**
+DeepProfiler reads all information from the index file such as the location of location files, the images and what set of data belongs to training and testing. The full index files and the sub selected index can be found in the [`pre-trained/data-prep/02_index_preperation/`](https://github.com/broadinstitute/neural-profiling/tree/main/pre-trained/data-prep/02_index_preperation) folder. 
+
+All details on how to train, sample, or profile can be found in the config. The DP wiki has a good description of all functions and an example config can be found on the [DeepProfiler page](https://github.com/broadinstitute/neural-profiling/wiki/DeepProfiler). 
+
+
+
+## Results
 
 Again, I can show how Spherizing is the best way to alleviate batch effects and improve the metric scores. Furthermore, there is no significant difference to be found between Efficientnet and Resnet. The Enrichment scores for the pretrained nets outperform the classic baseline by a factor of about 1.3. 
 
