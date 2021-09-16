@@ -1,13 +1,35 @@
-DeepProfiler is a core part of this project since it gives me the framework to run and train networks on the cell images.
+This page gathers practical advice and some tricks to be aware of when using DeepProfiler. 
 
-DeepProfiler repo: https://github.com/cytomining/DeepProfiler
-
-Juan's repo for experimental data and results with DP. Part of the repo includes some metrics that are important (and may need to be added to cyto-eval) https://github.com/broadinstitute/DeepProfilerExperiments/tree/master/ta-orf
+# Content 
+- Installation
+- Development
+- Examples and Guidance
 
 # Installation
-First, check out the [installation guide](https://github.com/cytomining/DeepProfiler/wiki/1.-Installing-DeepProfiler) on DeepProfiler. 
-If you want a more detailed guide with some troubleshooting help, here is my guide to the installation :) 
-[[Installing DeepProfiler]]
+First, check out the [installation guide](https://github.com/cytomining/DeepProfiler/wiki/1.-Installing-DeepProfiler) on DeepProfiler. Following this should be sufficient but in case you run into some roadblocks, here is a more detailed guide with some troubleshooting help. Please note, that simply using the docker images will alleviate any need for installations.
+
+### Detailed installation guide and tips 
+- Read the DeepProfiler Wiki
+- Do not use conda, use virtual env and pip instead
+- Make sure your pip is up to date
+- When running on the old (pre 2.X Tensorflow) version, Python 3.6 is required and 3.7 / 3.8 will likely give errors
+- For old DP version, these are the versions you should have installed efficientnet == 1.1.0; keras == 2.2.5; tensorflow-gpu == 1.15.2 and h5py == 2.10.0
+- Manually add `pip install tqdm` (or, better, add it to the requirement.txt) 
+- Change your `config.json` to `{ "train": { "sampling": "cache_size": 10 }}`
+- Run the demo to see if you have succeeded
+
+
+## Development
+At the time of writing (October 2021) the DeepProfiler [repo](https://github.com/cytomining/DeepProfiler) is undergoing a shift from being built on top of Tensorflow 1.15 to Tensorflow 2.5. The new development can be followed on the [tf2](https://github.com/cytomining/DeepProfiler/tree/tf2) branch. Furthermore, [Juan](https://github.com/jccaicedo] and [Nikita](https://github.com/Arkkienkeli) have been adding additional functionality for example real-time augmentation of images during training which is currently part of the tf2 branch. 
+
+## Examples and Guidance
+Generally speaking, one should try and seek guidance from Juan, Nikita, Niranj, and myself. These are currently the people who have worked with DP the most. 
+Additionally, there is a [DeepProfilerExperiments repository](https://github.com/broadinstitute/DeepProfilerExperiments) which holds examples of config files, indexes, and scripts for post-processing.
+
+### Example commands and files. 
+
+
+
 
 # Running your first pre-trained net
 Most problems you will encounter stem from a wrong config, so make sure you have checked everything: 
