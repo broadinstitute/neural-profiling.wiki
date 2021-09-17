@@ -18,11 +18,27 @@ First, check out the [installation guide](https://github.com/cytomining/DeepProf
 - Change your `config.json` to `{ "train": { "sampling": "cache_size": 10 }}`
 - Run the demo to see if you have succeeded
 
-### Other comments
 When running the demo data from the [Wiki](https://github.com/cytomining/DeepProfiler/wiki/2.-Project-structure)
 You need to add cache size to the config: `{ "train": { "sampling": "cache_size": 10 }}`
 You will also need to set `checkpoint: None` in the demo data to run successfully.  
 
+**CUDA and cuDNN**  
+Make sure the correct CUDA and cuDNN are installed and the paths are correct. Most machines you will be working on either run on CUDA 10 or CUDA 11. Check out the [NVIDIA installation guides](https://developer.nvidia.com/cuda-toolkit-archive) for details and [compatibility with TF](https://www.tensorflow.org/install/source#gpu)
+
+For the G2 and P2 GPU servers on EC2, the requirements are CUDA 10.0.0 and cuDNN 7.4.x; for the Ampere 100 GPUs used on the CHTC server, I needed to install CUDA 11.
+
+Check out these pages to see what versions you need for what TF version:  
+- https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html.  
+- https://developer.nvidia.com/rdp/cudnn-archive.
+- https://stackoverflow.com/questions/50622525/which-tensorflow-and-cuda-version-combinations-are-compatible.
+
+
+### Checklist before your first DP run
+- [ ] The size of the images aligns with the location files and the size in the `config.json`
+- [ ] The file names of the images align with the `index.csv`
+- [ ] The file names of the locations follow the right convention
+- [ ] You have at least two wells per plate
+- [ ] Can you run a dummy command on TensorFlow and does TF has access to your GPU?
 
 ## Development
 At the time of writing (October 2021) the DeepProfiler [repo](https://github.com/cytomining/DeepProfiler) is undergoing a shift from being built on top of Tensorflow 1.15 to Tensorflow 2.5. The new development can be followed on the [tf2](https://github.com/cytomining/DeepProfiler/tree/tf2) branch. Furthermore, [Juan](https://github.com/jccaicedo] and [Nikita](https://github.com/Arkkienkeli) have been adding additional functionality for example real-time augmentation of images during training which is currently part of the tf2 branch. 
@@ -33,8 +49,116 @@ Additionally, there is a [DeepProfilerExperiments repository](https://github.com
 
 ### Example commands and files. 
 
+**Example config file**
+Beware that some config variables need to be adapted to the machine and GPU RAM size.
+```
+{
+    "dataset": {
+        "metadata": {
+            "label_field": "Compound",
+            "control_value": "DMSO"
+        },
+        "images": {
+            "channels": [
+                "DNA",
+                "RNA",
+                "ER",
+                "AGP",
+                "Mito"
+              ],
+            "file_format": "png",
+            "bits": 8,
+            "width": 1080,
+            "height": 1080
+        },
+        "locations":{
+            "mode": "single_cells",
+            "box_size": 128,
+            "area_coverage": 0.75,
+            "mask_objects": false
+        }
+    },
+    "prepare": {
+        "illumination_correction": {
+            "down_scale_factor": 4,
+            "median_filter_size": 24
+        },
+        "compression": {
+            "implement": false,
+            "scaling_factor": 1.0
+        }
+    },
+    "train": {
+        "partition": {
+            "targets": [
+                "Compound"
+            ],
+            "split_field": "Split",
+            "training_values": ["Training"],
+            "validation_values": ["Test"]
+        },
+        "model": {
+            "name": "efficientnet",
+            "crop_generator": "sampled_crop_generator",
+            "metrics": ["accuracy", "top_k"],
+            "epochs": 20,
+            "initialization":"ImageNet",
+            "params": {
+                "learning_rate": 0.005,
+                "batch_size": 128,
+                "conv_blocks": 0,
+                "feature_dim": 256,
+                "pooling": "avg"
+            },
+            "lr_schedule": "cosine"
+        },
+        "sampling": {
+            "factor": 0.5,
+            "workers": 8,
+            "cache_size": 20000
+        },
+        "validation": {
+            "frequency": 1,
+            "top_k": 5,
+            "batch_size": 32,
+            "frame": "val",
+            "sample_first_crops": true
+        }
+    },
+    "profile": {
+      "feature_layer": "pool5",
+      "checkpoint": "checkpoint_0015.hdf5",
+      "batch_size": 512
+    }
+}
 
+```
 
+The Profile section of the config changes depending on if a 'manually' trained model is used or if you are downloading a model which happens if no model file is found. In this case, the config reads:
+```
+    "profile": {
+      "use_pretrained_input_size": 224,
+      "feature_layer": "avg_pool",
+      "checkpoint": "efficientnetb0_notop.h5",
+      "batch_size": 512
+    }
+```
+
+**Execution commands**
+A typical execution of DP will look like this. 
+
+Sampling: 
+```
+python3 deepprofiler --root=/local_group_storage/broad_data/michael/training/ --config=config_sample.json --metadata=XX_index.csv --sample=XX_sample sample-sc
+```
+Training: 
+```
+python3 deepprofiler --gpu=0 --metadata=XX_index.csv --exp=YY_train --sample=XX_sample --root=/home/user/project_dir/ --config=config_train.json train 2>&1 | tee log/log_train_YY.txt
+```
+Profile:
+```
+python3 deepprofiler --gpu=0 --root=/home/user/project_dir/ --config=config_profile.json --metadata=XX_index.csv --exp=YY_profile profile
+```
 
 # Running your first pre-trained net
 Most problems you will encounter stem from a wrong config, so make sure you have checked everything: 
@@ -47,19 +171,6 @@ Most problems you will encounter stem from a wrong config, so make sure you have
 ```
 python3 deepprofiler --root=/home/ubuntu/project_dir/ --config=config.json --metadata=index_60.csv --logging=mykeyfile.key profile &> logs/log.txt
 ```
-
-## CUDA and cuDNN 
-Ask Nikita, this is still voodo magic to me.  
-Depending on the GPU, you may need to adapt the CUDA and cuDNN versions. Currently, I am running
-
-CUDA 10.0.0 and cuDNN 7.4.x
-
-Check out these pages to see what versions you need for what TF version:  
-https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html.  
-https://developer.nvidia.com/rdp/cudnn-archive.  
-https://stackoverflow.com/questions/50622525/which-tensorflow-and-cuda-version-combinations-are-compatible. 
-
-
 
 # Experimental results
 
