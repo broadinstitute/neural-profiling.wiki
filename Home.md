@@ -14,7 +14,7 @@ The following people were also involved in my project and helped me at various p
 [The JUMP-Cell Painting Consortium](https://jump-cellpainting.broadinstitute.org) _is creating a new data-driven approach to drug discovery based on cellular imaging, image analysis, and high dimensional data analytics_. This project contributes to the consortium's goal by developing and exploring the pipeline of deep neural-net-driven feature space extraction. 
 
 ### LINCS database 
-The Library of Integrated Network-Based Cellular Signatures, short the [LINCS database](https://github.com/broadinstitute/lincs-cell-painting) aims to create publicly available resources to characterize how cells respond to perturbation. Around 10 million A549 (lung cancer) cells are perturbed with 1,571 different compounds across 6 doses in 5 technical replicates. The classical profiling steps employed in the LINCS project shares many similarities with my project.
+The Library of Integrated Network-Based Cellular Signatures, short the [LINCS database](https://github.com/broadinstitute/lincs-cell-painting) aims to create publicly available resources to characterize how cells respond to perturbation. Around 100 million A549 (lung cancer) cells are perturbed with 1,571 different compounds across 6 doses in 5 technical replicates. The classical profiling steps employed in the LINCS project shares many similarities with my project.
 
 ## Project and Wiki structure
 
