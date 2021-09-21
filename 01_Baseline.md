@@ -22,7 +22,7 @@ Size:
 - 386 wells per plate
 - 9 sites per well
 
-With each well containing ~2,000 cells and with ~52,000 wells in total, the LINCS database holds around 10 million cells.
+With each well containing ~2,000 cells and with ~52,000 wells in total, the LINCS database holds around 100 million cells.
 
 The different stages of processing, from images of each site to the aggregated profile (feature space) of a compound, are described in the [`profiles`](https://github.com/broadinstitute/lincs-cell-painting/tree/master/profiles) section of the LINCS repository. 
 
