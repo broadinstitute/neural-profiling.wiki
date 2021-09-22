@@ -1,7 +1,37 @@
 Finally, I train my own models to be able to classify single-cell images into their respective perturbations. This so-called Weakly Supervised Representation Learning leads the pre-trained model to become more sensitive to cell inputs and partially displays better metric scores.
 
 # Content
+- Training Index
+- Results
 
+
+# Training Index
+The training index determines the split between training, testing, and unused cells in an `index.csv` file that can be found in the `/trained/index/` folder. In this file, I define which sites are used for training, which sites are used in the test set (which happens after every epoch of training), and which sites and cells will not be used anywhere. Furthermore, during the sampling of an index file a sampling factor between 0 and 1 is set which determines the percentage of cells cropped into the sampling folder from the full amount provided by the index file. In other words: If the sampling factor is 0.2 and the site A01/1 is marked for training in the index.csv, then 20% of all ~200 cells in the A01/1 site are cropped and added to the sampling folder. 
+
+Throughout the experiments, different indexes and subsections of the full dataset will be used to train and test. I will be able to show the effect of training on the evaluation metrics as well as keep training times down by training on subsections of the data. Below I will list the different indexes created and their sampling 
+
+
+## Indexes
+**817 sample**
+1,487,477 cells
+
+
+915 sample
+322,238 cells
+
+
+826 sample
+1,546,126 cells
+
+
+Top20 Moa
+4,036,145 cells
+
+812/811 sample)
+1,457,934
+
+823 sample
+1,533,027
 
 # Results
 
