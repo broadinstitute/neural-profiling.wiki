@@ -86,4 +86,15 @@ Week1_22123/B02
 
 [Profile results](https://github.com/broadinstitute/neural-profiling/blob/main/pre_profiles.zip)
 
-<!-- This is commented out. -->
+## For Niranj:
+1. download [example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing) to `/jamboree/`
+2. `unzip example_data.zip`
+3. `docker run -it --rm -v ~/jamboree:/jamboree michaelbornholdt/deep_profiler:jamboree`
+4. check that the mount worked: `ls /jamboree/example_data/` should give inputs and outputs
+5. `python3 deepprofiler --root=/jamboree/example_data/ --config=config.json prepare`
+6. in `/jamboree/example_data/inputs/config/config.json` change the profile: checkpoint to `"None"`
+7. `python3 deepprofiler --root=/jamboree/example_data/ --config=config.json profile`
+8. create aggregate.py in /example_data/ with code above and run it.
+9. DONE! :) 
+
+comment out: -->
