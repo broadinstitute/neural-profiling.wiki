@@ -2,16 +2,24 @@
 
 [DeepProfiler repository](https://github.com/cytomining/DeepProfiler)
 
-## 
+## Feedback
 - [DeepProfiler Wiki](https://docs.google.com/document/d/1BQ2imZwqLPsbpOKNzW8qP-4MLNCWma_rVSzE1y8PnIk/edit?usp=sharing) is WIP. Please comment your feedback directly in the document! 
+[Error log](https://docs.google.com/document/d/1d8VmzqOpY-USZ-RLOf2weWt15qjADqGYL-bPp73a6rE/edit?usp=sharing)
 
-# Downloading example data
-[example data](https://broadinstitute.enterprise.slack.com/files/W016LLKQRDH/F02NDMT8NUQ/example_data.zip)
+## Downloading example data
+[example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing)
+Ignore Virus error :) 
 
-## Installing DP
-[Docker images](https://hub.docker.com/repository/docker/michaelbornholdt/deep_profiler/general)
 
-U
+
+## Docker
+[Docker image for today](https://hub.docker.com/r/michaelbornholdt/deep_profiler/tags)
+
+Pull with 
+`docker pull michaelbornholdt/deep_profiler:jamboree`
+
+Run with
+`docker run -it --rm -v ~/project:/project michaelbornholdt/deep_profiler:jamboree`
 
 ## Aggregation
 
