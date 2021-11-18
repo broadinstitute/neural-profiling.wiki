@@ -1,5 +1,7 @@
-
+## Github repos
 [DeepProfiler repository](https://github.com/cytomining/DeepProfiler)
+[Cytominer-eval](https://github.com/cytomining/cytominer-eval)
+[Pycytominer](https://github.com/cytomining/pycytominer)
 
 ## Feedback
 - [DeepProfiler Wiki](https://docs.google.com/document/d/1BQ2imZwqLPsbpOKNzW8qP-4MLNCWma_rVSzE1y8PnIk/edit?usp=sharing) is WIP. Please comment your feedback directly in the document! 
@@ -10,7 +12,7 @@
 
 Unzip file and move to to a convenient location. This is your project folder! 
 
-Example self-trained model: 
+Example [self-trained model](https://github.com/broadinstitute/neural-profiling/blob/5ec76941364dd9c13b0d0b487c3908943029a844/checkpoint_0030.hdf5): Move this to `/project/outputs/profile_folder/checkpoints/`
 
 ## Docker
 [Docker image for today](https://hub.docker.com/r/michaelbornholdt/deep_profiler/tags)
