@@ -9,7 +9,6 @@
 
 ## Downloading example data
 Download this [example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing)! (Ignore Virus error)
-
 Unzip file and move to to a convenient location. This is your project folder! 
 
 Example [self-trained model](https://github.com/broadinstitute/neural-profiling/blob/5ec76941364dd9c13b0d0b487c3908943029a844/checkpoint_0030.hdf5): Move this to `/project/outputs/profile_folder/checkpoints/`
