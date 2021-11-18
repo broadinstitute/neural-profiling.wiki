@@ -79,3 +79,9 @@ Week1_22123/B03
 Week1_22123/B04
 Week1_22123/B02
 ```
+
+# Don't cheat
+
+[Compression results](https://github.com/broadinstitute/neural-profiling/blob/main/compressed.zip)
+
+[Profile results](https://github.com/broadinstitute/neural-profiling/blob/main/pre_profiles.zip)
