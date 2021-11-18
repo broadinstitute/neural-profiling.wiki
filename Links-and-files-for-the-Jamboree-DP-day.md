@@ -10,6 +10,8 @@
 
 Unzip file and move to to a convenient location. This is your project folder! 
 
+Example self-trained model: 
+
 ## Docker
 [Docker image for today](https://hub.docker.com/r/michaelbornholdt/deep_profiler/tags)
 
@@ -22,4 +24,5 @@ Run with
 ## Aggregation
 
 [Aggregation function](https://github.com/cytomining/pycytominer/blob/update_agg_TF2/pycytominer/cyto_utils/DeepProfiler_processing.py)
+
 Run Aggregation with code example found in the [Wiki](https://docs.google.com/document/d/1BQ2imZwqLPsbpOKNzW8qP-4MLNCWma_rVSzE1y8PnIk/edit?usp=sharing)
