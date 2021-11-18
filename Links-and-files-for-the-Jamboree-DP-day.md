@@ -21,5 +21,5 @@ Run with
 
 ## Aggregation
 
-[Aggregation function](https://raw.githubusercontent.com/cytomining/pycytominer/update_agg_TF2/pycytominer/cyto_utils/DeepProfiler_processing.py)
-(normally part of Pycytominer)
+[Aggregation function](https://github.com/cytomining/pycytominer/blob/update_agg_TF2/pycytominer/cyto_utils/DeepProfiler_processing.py)
+Run Aggregation with code example found in the [Wiki](https://docs.google.com/document/d/1BQ2imZwqLPsbpOKNzW8qP-4MLNCWma_rVSzE1y8PnIk/edit?usp=sharing)
