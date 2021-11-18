@@ -8,7 +8,7 @@
 - [Error log](https://docs.google.com/document/d/1d8VmzqOpY-USZ-RLOf2weWt15qjADqGYL-bPp73a6rE/edit?usp=sharing)
 
 ## Downloading example data
-[example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing)(Ignore Virus error)
+Download this [example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing)! (Ignore Virus error)
 
 Unzip file and move to to a convenient location. This is your project folder! 
 
