@@ -4,13 +4,12 @@
 
 ## Feedback
 - [DeepProfiler Wiki](https://docs.google.com/document/d/1BQ2imZwqLPsbpOKNzW8qP-4MLNCWma_rVSzE1y8PnIk/edit?usp=sharing) is WIP. Please comment your feedback directly in the document! 
-[Error log](https://docs.google.com/document/d/1d8VmzqOpY-USZ-RLOf2weWt15qjADqGYL-bPp73a6rE/edit?usp=sharing)
+- [Error log](https://docs.google.com/document/d/1d8VmzqOpY-USZ-RLOf2weWt15qjADqGYL-bPp73a6rE/edit?usp=sharing)
 
 ## Downloading example data
-[example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing)
-Ignore Virus error :) 
+[example data](https://drive.google.com/file/d/1Sn0HLr4bLSnliXCZnIg6HoQ_Sh7A4VPt/view?usp=sharing)(Ignore Virus error)
 
-
+Unzip file and move to to a convenient location. This is your project folder! 
 
 ## Docker
 [Docker image for today](https://hub.docker.com/r/michaelbornholdt/deep_profiler/tags)
@@ -19,7 +18,7 @@ Pull with
 `docker pull michaelbornholdt/deep_profiler:jamboree`
 
 Run with
-`docker run -it --rm -v ~/project:/project michaelbornholdt/deep_profiler:jamboree`
+`docker run -it --rm -v ~/project_folder:/project_folder michaelbornholdt/deep_profiler:jamboree`
 
 ## Aggregation
 
