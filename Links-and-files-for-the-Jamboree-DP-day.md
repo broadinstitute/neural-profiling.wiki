@@ -1,4 +1,3 @@
-# Links and files used during the Jamboree day
 
 [DeepProfiler repository](https://github.com/cytomining/DeepProfiler)
 
