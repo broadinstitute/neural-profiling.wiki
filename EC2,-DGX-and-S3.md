@@ -28,6 +28,9 @@ Read the
 For DeepProfiler, we want to optimize the speed of the training and profiling. This means using Tensorflow on GPUs. Even the smallest GPU instance improves the speed of DeeeProfiler (DP) by 40 fold.
 The instances I have tried out so far are the P2 and P3 families. The P2 seems to be the cheapest of the GPU instances.
 
+### Choose image
+I used the Deep Learning AMI (Ubuntu 18.04) Version 43.0 image and installed DeepProfiler on top. This image has Tensorflow and all other relevant deep learning features available. Make the local EBS around 150 GB large. 
+
 
 ## Important commands for cloud computing:
 
