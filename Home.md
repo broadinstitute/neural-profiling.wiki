@@ -36,4 +36,4 @@ In the [second chapter](https://github.com/broadinstitute/neural-profiling/wiki/
 - [[CHTC-Docker]]
 ### Personal
 - [[Personal Resource List]]
-- [[Helper Page | Jamboree DeepProfiler day]]
+- [Helper Page | Jamboree DeepProfiler day](https://github.com/broadinstitute/neural-profiling/wiki/Helper-Page-%7C-Jamboree-DeepProfiler-day)
